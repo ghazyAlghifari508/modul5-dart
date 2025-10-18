@@ -1,0 +1,15 @@
+void main() {
+  print("\n******** PROGRAM DENGAN EXCEPTION HANDLING ********\n");
+  try {
+    int hasil = 9 ~/ 3;
+    print("Hasil pembagian = $hasil");
+    print("Pernyataan dalam blok try setelah bebas dari exception.");
+  } catch (e) {
+    print("Exception tertangkap: $e");
+    print("Exception terjadi karena pembagian dengan nol.");
+  }
+  print("\nPernyataan di luar blok try-catch.");
+}
+
+/// Baris int hasil = 9 ~/ 0; menyebabkan exception (IntegerDivisionByZeroException) karena pembagian dengan nol tidak valid.
+/// Saat error terjadi, baris berikutnya dalam try tidak dieksekusi. Program langsung melompat ke blok catch
